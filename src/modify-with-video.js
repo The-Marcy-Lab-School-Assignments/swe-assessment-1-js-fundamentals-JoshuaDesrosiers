@@ -22,17 +22,24 @@
 
   ADD YOUR LOOM LINK HERE: __________
 */
+// draft 1 https://www.loom.com/share/5f6edafae23b4943b493553c0d043ebf
+// draft 2 https://www.loom.com/share/7a39732253bb4047b271b81499900fbf?sid=2bb87916-6bb7-44bd-950f-0a37acadc0d0
+// draft 3 https://www.loom.com/share/024df74afd94497dace5b466a759bcad
+// do not share these links anywhwere lol
 
 const players = [
   { name: 'Taylor', score: 0 },
   { name: 'Jordan', score: 0 },
   { name: 'Alex', score: 0 },
   { name: 'Morgan', score: 0 },
+  //non existent index 
 ];
+// this is the object we start with and will be modifying
+
 
 const increaseScore = (name) => {
-  for (let i = 0; i <= players.length; i++) {
-    if (players[i].name = name) {
+  for (let i = 0; i < players.length; i++) { //fixed
+    if (players[i].name === name) { //is not a proper if statement 
       players[i].score += 1;
     }
   }
@@ -54,7 +61,7 @@ const resetAllScores = () => {
 }
 
 const resetSingleScore = (player) => {
-  score = 0;
+  player.score = 0;
 }
 
 const getTopScorer = () => {
@@ -81,9 +88,25 @@ decreaseScore('Jordan');
 console.log(players);
 console.log(getTopScorer());
 
+
+  // { name: 'Taylor', score: 0 },
+  // { name: 'Jordan', score: -1 },
+  // { name: 'Alex', score: 2 },
+  // { name: 'Morgan', score: 0 },
+  // alex
+
+
+
 resetAllScores();
 console.log(players);
+
+  // { name: 'Taylor', score: 0 },
+  // { name: 'Jordan', score: 0 },
+  // { name: 'Alex', score: 0 },
+  // { name: 'Morgan', score: 0 },
+
 console.log(getTopScorer());
+// taylor
 
 // ============================================
 // Exports
